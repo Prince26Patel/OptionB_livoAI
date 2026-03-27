@@ -1,0 +1,32 @@
+[
+  {
+    "id": "Q1",
+    "question": "What does the activation of a neuron represent and what range does it occupy?",
+    "expected_source": "3b1b_neural_net",
+    "expected_timerange": [180, 270]
+  },
+  {
+    "id": "Q2",
+    "question": "Explain how the softmax function is used in neural networks",
+    "expected_source": "3b1b_neural_net",
+    "expected_timerange": [400, 500]
+  },
+  {
+    "id": "Q3",
+    "question": "What role do transformers play in modern deep learning?",
+    "expected_source": "3b1b_transformers",
+    "expected_timerange": [100, 200]
+  },
+  {
+    "id": "Q4",
+    "question": "Define and explain reinforcement learning",
+    "expected_source": "campusx_deeplearn",
+    "expected_timerange": [50, 150]
+  },
+  {
+    "id": "Q5",
+    "question": "What are the key differences between supervised and unsupervised learning?",
+    "expected_source": "codeharry_ml",
+    "expected_timerange": [100, 250]
+  }
+]
